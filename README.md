@@ -92,7 +92,7 @@ I believe in learning by building, experimenting with new technologies and conti
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=106khattershorya-boop&background=0D0B14&border=6D28D9&ring=A78BFA&fire=C4B5FD&currStreakLabel=C4B5FD&sideLabels=C4B5FD&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF" />
+  <img src="./profile/streak.svg" alt="GitHub Streak" />
 </p>
 
 

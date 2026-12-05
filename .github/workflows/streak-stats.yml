@@ -19,7 +19,7 @@ jobs:
       - name: Generate streak stats
         uses: zients/github-readme-streak-stats@v2
         with:
-          options: "user=106khattershorya-boop&background=0D0B14&border=6D28D9&stroke=A78BFA&disable_animations=true"
+          options: "user=106khattershorya-boop&background=0D0B14&border=6D28D9&stroke=A78BFA&ring=A78BFA&fire=C4B5FD&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=C4B5FD&sideLabels=C4B5FD&dates=9CA3AF&disable_animations=true"
           path: profile/streak.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
